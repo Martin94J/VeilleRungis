@@ -1,5 +1,5 @@
 {
-  "maj": "2026-11-30T02:21:37.739934+00:00",
+  "maj": "2026-11-30T12:45:23.981129+00:00",
   "themes": [
     "Ville",
     "Acteurs",
@@ -14,6 +14,15 @@
       "source": "20 Minutes",
       "date": "2026-11-30T00:20:00+00:00",
       "theme": "Divers"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMTRzYXBkeUNjMnRIMl9jVkpDYmF4YXU4emlvQVpNVVVjRWFLdkYweGRXaW52TzFBSWRaUjVOMVBCM0R6cWQyWW43a045NG5waThFZ0RmN3NiSXlhWVBPeGgzbzVSLXBYeWJLLWtsMVdJVlY5cTFGSkdTYS1OSHBpXw?oc=5",
+      "titre": "Agoralim à Goussainville : les demandes du Val-d’Oise",
+      "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMTRzYXBkeUNjMnRIMl9jVkpDYmF4YXU4emlvQVpNVVVjRWFLdkYweGRXaW52TzFBSWRaUjVOMVBCM0R6cWQyWW43a045NG5waThFZ0RmN3NiSXlhWVBPeGgzbzVSLXBYeWJLLWtsMVdJVlY5cTFGSkdTYS1OSHBpXw?oc=5",
+      "image": "",
+      "source": "laclepublique.fr",
+      "date": "2026-11-29T20:13:23+00:00",
+      "theme": "Acteurs"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTDBxYzM5a2JKRHFqZGVRMGtiZTJFaVZQTTREbnhkVVl0VzlyQWV6TF9Qdm1hZVdKeGZWVFRyNzlWRDl3UFdQS3drSHRoY3RCSUFjNmswSkNvSVJVVzc5UlU3OGN3Y2dsY1JmQTVHTDVTenp3Rnl1bW5MN2hpUExDbGpJQUM3amJMUm5zRg?oc=5",
@@ -106,11 +115,20 @@
       "theme": "Acteurs"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQclVCazlhOUtUNnhIWWpNeWRQLUhIQU5wRFU0aVktRWdXTkNxeDFFVTBWMzFJVnFnT2hIRDNINHJVTlBIeThtMU1EQUowaVU0MlNXWjNScmJMNDNJOHN2N211dlZFMHFuZ3pYNXRsVlAwZG9YRGFJZ0xQdkNyQWYzOWtseEp5M0FDdW5SVVR5LUI3cDdYMHlKdm1INEVsWC1teEY3NS1nSEZOODhmQm9iQVh6WFNHSTFKZTdvSWtrcmY4MnFkNldKeA?oc=5",
-      "titre": "Grands reportages - Quand Rungis met les petits plats dans les grands",
-      "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQclVCazlhOUtUNnhIWWpNeWRQLUhIQU5wRFU0aVktRWdXTkNxeDFFVTBWMzFJVnFnT2hIRDNINHJVTlBIeThtMU1EQUowaVU0MlNXWjNScmJMNDNJOHN2N211dlZFMHFuZ3pYNXRsVlAwZG9YRGFJZ0xQdkNyQWYzOWtseEp5M0FDdW5SVVR5LUI3cDdYMHlKdm1INEVsWC1teEY3NS1nSEZOODhmQm9iQVh6WFNHSTFKZTdvSWtrcmY4MnFkNldKeA?oc=5",
+      "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPY2dac2J0X2xPY0pJYlZrZ3g0eDBRaU51VERNTDgzOHNLTkItNDNfamZHUGM3TlpVYVRwaFYwbGRqb2M0LS1NTF9uWlM0LVRJMFBfWkJIV09icHVTVVZ5M1dXbVRFX2NDRHBUUTRKcW93ZkRaa0tTRkJaRm5KSHF2T3o2SXNtX1V1a2lNV2JDbzd4UmpOMy01UFVSb1BCdTV0X3RvdHUtRQ?oc=5",
+      "titre": "Les perturbations RATP et SCNF à Paris et en Île-de-France du 23 au 29/11",
+      "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPY2dac2J0X2xPY0pJYlZrZ3g0eDBRaU51VERNTDgzOHNLTkItNDNfamZHUGM3TlpVYVRwaFYwbGRqb2M0LS1NTF9uWlM0LVRJMFBfWkJIV09icHVTVVZ5M1dXbVRFX2NDRHBUUTRKcW93ZkRaa0tTRkJaRm5KSHF2T3o2SXNtX1V1a2lNV2JDbzd4UmpOMy01UFVSb1BCdTV0X3RvdHUtRQ?oc=5",
       "image": "",
-      "source": "TF1+",
+      "source": "20 Minutes",
+      "date": "2026-11-22T22:34:00+00:00",
+      "theme": "Divers"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMjZ0bElQZE1teXFra0dEWXpFeDg2ZFVMWDh5STVvcUNsSGtVbkszcGNJX1BEa0IwcnlPX2FTdGlrQzA5ZlJGU3JnejJ0LXI0cTFDZWJDZG44dFR2bjlVWm1wVUVnY0VCeTMtZWJoZnpfclJRYjZDOFZLYWdPcXp3TXlfeFlpWWNPQWlINVZ1alVnc0dZaXNUQ2sxUngyU1F1VFU5cFlEcGF5NEhiZjBrSmFmWVRYaXQtYVdOM3hnLWxKeUtpTEE?oc=5",
+      "titre": "Grands reportages - Quand Rungis met les petits plats dans les grands",
+      "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMjZ0bElQZE1teXFra0dEWXpFeDg2ZFVMWDh5STVvcUNsSGtVbkszcGNJX1BEa0IwcnlPX2FTdGlrQzA5ZlJGU3JnejJ0LXI0cTFDZWJDZG44dFR2bjlVWm1wVUVnY0VCeTMtZWJoZnpfclJRYjZDOFZLYWdPcXp3TXlfeFlpWWNPQWlINVZ1alVnc0dZaXNUQ2sxUngyU1F1VFU5cFlEcGF5NEhiZjBrSmFmWVRYaXQtYVdOM3hnLWxKeUtpTEE?oc=5",
+      "image": "",
+      "source": "TF1 Info",
       "date": "2026-11-21T08:00:00+00:00",
       "theme": "Ville"
     },
@@ -302,15 +320,6 @@
       "source": "Le Journal du Centre",
       "date": "2026-11-02T08:00:00+00:00",
       "theme": "Divers"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVHBWMTlKUHZsME1KUFdFLVQ5N3dGdUNxRnM4M2JOSUNuZEtWcWpSdnBQNUUxNWZQeVN2RlcxUDJkYnBBN183M2Fjb1JqRkY5N1pkSVZMRkVBSTJaRTNjUFR2Ml9xZmx4Sy0tRExZSHpVR2VBb1dpbUhGeV9vQmh3ZGg5RkVEQWxLbm1GZFZtdzc?oc=5",
-      "titre": "Agoralim : la future plateforme de Rungis à Goussainville",
-      "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVHBWMTlKUHZsME1KUFdFLVQ5N3dGdUNxRnM4M2JOSUNuZEtWcWpSdnBQNUUxNWZQeVN2RlcxUDJkYnBBN183M2Fjb1JqRkY5N1pkSVZMRkVBSTJaRTNjUFR2Ml9xZmx4Sy0tRExZSHpVR2VBb1dpbUhGeV9vQmh3ZGg5RkVEQWxLbm1GZFZtdzc?oc=5",
-      "image": "",
-      "source": "laclepublique.fr",
-      "date": "2026-10-31T07:00:00+00:00",
-      "theme": "Acteurs"
     }
   ],
   "pages": [
