@@ -1,20 +1,11 @@
 {
-  "maj": "2026-12-18T11:50:32.441772+00:00",
+  "maj": "2026-12-18T17:12:36.367910+00:00",
   "themes": [
     "Ville",
     "Acteurs",
     "Divers"
   ],
   "actus": [
-    {
-      "id": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOYllYUTdpbHQ4QUlLd2dsWi1DcWNmbnlVa01BQVE2ak5admVTUTRwQ3NsNk0yVU5Ja2ZBX3BKOWY2UkE2dDRtcXA4Y3dJX3ZZczhOQXVfZnEtMGhJdmJqZ3h6VFc1dkNpcDdGRlFTWmU5djJvMGZ3bG1TNVVNclJvcy1iamt0VnNvQTYwMjJNUldVSGU1MnBpX19weDg5VElfVnRWeGxDNFFIV0k1UzQxc0ZwdDF1UkhEaEMybEl2Tk9yY0hpMWIwWFlRUTd1Qm5SeHEtTnZISlJfZ001NlNqUmtwcmg4aGctVkRxTmRMdzVzUFZPYWxyU2pMdUctcjE3SlEwRlc0dDl0X2V5cWhWWWdodHh2VWdLQTZKblNDeXg4TUczRjRoR0FwQ1NPRTZS?oc=5",
-      "titre": "Foie gras en baisse, poularde à la place du chapon… Les bons plans des experts du MIN de Rungis pour les fêtes sans se ruiner",
-      "lien": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOYllYUTdpbHQ4QUlLd2dsWi1DcWNmbnlVa01BQVE2ak5admVTUTRwQ3NsNk0yVU5Ja2ZBX3BKOWY2UkE2dDRtcXA4Y3dJX3ZZczhOQXVfZnEtMGhJdmJqZ3h6VFc1dkNpcDdGRlFTWmU5djJvMGZ3bG1TNVVNclJvcy1iamt0VnNvQTYwMjJNUldVSGU1MnBpX19weDg5VElfVnRWeGxDNFFIV0k1UzQxc0ZwdDF1UkhEaEMybEl2Tk9yY0hpMWIwWFlRUTd1Qm5SeHEtTnZISlJfZ001NlNqUmtwcmg4aGctVkRxTmRMdzVzUFZPYWxyU2pMdUctcjE3SlEwRlc0dDl0X2V5cWhWWWdodHh2VWdLQTZKblNDeXg4TUczRjRoR0FwQ1NPRTZS?oc=5",
-      "image": "",
-      "source": "Le Parisien",
-      "date": "2026-12-18T05:10:00+00:00",
-      "theme": "Ville"
-    },
     {
       "id": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOeHdGa3lPak5CcDJrUlRYSF9zZm9zcGpYUkVRYzc1QS1JN0VCcUVKOW9pcFh2d3J0aW5UNG5BMFE2OFJYNlpWcS1CWkg3RmZzd3htVFAtWGhfYXRyak01blZhRDFzcEVySmhkYUhpNVZtZW1YaHZpNHk3bUN0dWJYc1RkYlVmX1ZXMXNFRlp0dkdOY1ZlQnl1M095YmJpYnp4MUJjRnlRXzdZQU5IUnRwSm5BLVdfWVZ2OGxWeWpVclFRU0hDX0psZF9ITmtQVFVLdW5nTlp4LUdCY1RlN0U4Wkw1Q3FVQzBPVV9LX1dfX01jX3FJcU5UUG1xRFZuTUd5cjdyYXBQVnlrYVRQMXl0dzdmZXFGVVRRLTRNLXAwRFJIYWp0?oc=5",
       "titre": "« Les fins de mois sont difficiles » : le marché de Rungis joue les Pères Noël en offrant des paniers aux plus précaires",
@@ -97,6 +88,15 @@
       "theme": "Acteurs"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOR3FvSXR2VzdTczF1ZnFFdWZqM01md3pFTkZ1ODFvV1o5cGpsdkVZYnVLaU1EUTNKZFAwbTg0aG9fdHhKVmNsdDRaZk1pY1RmY1VEZF9kQm5HNmczZUdTZHFVVzZkNnZWd0FBVFlUTFNUWnJsQkNsRlQzRlFqcmhzYnpRTS1pWEsxY2ROWHZWLTJiaFdHdmhTTXR0MERybWxnZm9lOE1wcHdiM2xfMlNWNk5PMV9YOFdfUVhqT3Q2ZXRiRUNTSVVRanlvMkRBSjdIaWIxMXpmNzZ0aEgtbTNkRC1oREY?oc=5",
+      "titre": "Les Glorieuses de Bresse de retour à Louhans ce samedi : « C’est une fête qui récompense le travail des éleveurs »",
+      "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOR3FvSXR2VzdTczF1ZnFFdWZqM01md3pFTkZ1ODFvV1o5cGpsdkVZYnVLaU1EUTNKZFAwbTg0aG9fdHhKVmNsdDRaZk1pY1RmY1VEZF9kQm5HNmczZUdTZHFVVzZkNnZWd0FBVFlUTFNUWnJsQkNsRlQzRlFqcmhzYnpRTS1pWEsxY2ROWHZWLTJiaFdHdmhTTXR0MERybWxnZm9lOE1wcHdiM2xfMlNWNk5PMV9YOFdfUVhqT3Q2ZXRiRUNTSVVRanlvMkRBSjdIaWIxMXpmNzZ0aEgtbTNkRC1oREY?oc=5",
+      "image": "",
+      "source": "Le JSL",
+      "date": "2026-12-11T18:15:00+00:00",
+      "theme": "Divers"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQR3pFMXpVM3BjM0dveElNWjdSeXQ5bUFfeTRmWHE2TWtZMXNpbkk0anVvSnljd3ZOZGo4V2JIV1E5V2d3TGloNFNEUkhJajNXWWI2clMzX0twOXlzbVRaS1owa3BNUlpzOEVVelRUVzNCTTFvZW5nUHpBT0JtT2JRQ2dPMzRYTE9tdWJwdHEtNXJuSU9heXdWSllaclBDb2JILVVUU1NSR054Ml9EOUMxUGpOTHR1bzlJaXFVNkdXRmc5YldZSnFaZ2ZoNVE4Ti1aV0pXMFdva3JtQXJxb2ZXa1REODd4MEpMbVF5X3FYZ2MydWtIMDVoZTQ3WUxjdw?oc=5",
       "titre": "\"De plus en plus, les collectivités ont compris que la logistique urbaine est aussi une affaire d'aménagement\" (Guillaume Aubert, Sogaris)",
       "lien": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQR3pFMXpVM3BjM0dveElNWjdSeXQ5bUFfeTRmWHE2TWtZMXNpbkk0anVvSnljd3ZOZGo4V2JIV1E5V2d3TGloNFNEUkhJajNXWWI2clMzX0twOXlzbVRaS1owa3BNUlpzOEVVelRUVzNCTTFvZW5nUHpBT0JtT2JRQ2dPMzRYTE9tdWJwdHEtNXJuSU9heXdWSllaclBDb2JILVVUU1NSR054Ml9EOUMxUGpOTHR1bzlJaXFVNkdXRmc5YldZSnFaZ2ZoNVE4Ti1aV0pXMFdva3JtQXJxb2ZXa1REODd4MEpMbVF5X3FYZ2MydWtIMDVoZTQ3WUxjdw?oc=5",
@@ -167,6 +167,15 @@
       "source": "Citoyens.com",
       "date": "2026-12-07T08:00:00+00:00",
       "theme": "Acteurs"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYTR1VVNBUF8wSmxWYVVLUlFiNkEzZGFHRVBGblNjZjNJaWtsV2tibm9UTjlHQ1FaaWpzRVhua21IazVFNGNFa1FleVcxckFGNnMtV1lJR3FpVmNiZEx3MjBfbEtETDFnNzJKSVc0c1hjZUhTYmN6V2JuZndMemlRcGptOTM1d1d0YUFlYVBQNWlxNm5JbGRYNGpR?oc=5",
+      "titre": "RER C et ligne V : Offre de transport et travaux en décembre 2026",
+      "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYTR1VVNBUF8wSmxWYVVLUlFiNkEzZGFHRVBGblNjZjNJaWtsV2tibm9UTjlHQ1FaaWpzRVhua21IazVFNGNFa1FleVcxckFGNnMtV1lJR3FpVmNiZEx3MjBfbEtETDFnNzJKSVc0c1hjZUhTYmN6V2JuZndMemlRcGptOTM1d1d0YUFlYVBQNWlxNm5JbGRYNGpR?oc=5",
+      "image": "",
+      "source": "Étampes",
+      "date": "2026-12-05T08:00:00+00:00",
+      "theme": "Divers"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOY3ZwSXVQcm5sdFd0ZkRuSTFQT1ZSRFo2OEd3bVdvRzIyZlVkU09HdWxyYW5OZ1ZUWFFMYzhoanB5ajVRSjRISXpjYmE4eml5c0M1TW91dEdJWmNnZGFPVThrNGZZdWdrdE5rU2Nmdzd1dHJTalRDeFBNVlM0MTVkU3JvX3NGNXJJRUhrZU9IbUtKamd4T0FidUtiNGN3U19aVEdaZkk5dU9LX25BLVB6UFowM0plX1NNNWctcDdLc1JabjBucE1oa1FobEI5Ymhocm1HX0dCTlhtZw?oc=5",
@@ -247,6 +256,15 @@
       "image": "",
       "source": "Actu.fr",
       "date": "2026-11-29T08:00:00+00:00",
+      "theme": "Ville"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUG9QaHo0V0JnVjVScjVyN3h0cmt2ZWV0dHBGYmN0MUtPVjdHellaYkt1bTBucmFtbHFOTFBmTjRlN1ZndXQ2d2hsSmdsTnpPWFN2QlA4TldVOUVSWm1RNENna21FTFdod2Q3ckxBeGZNZGg5c0xVNXltUW4xSVY1T3lOUVRVd3JUcUl6S0lLV0x0NGlQLW55dTVqTk5BSHgyb0RuYTM3UE55SXYxVW9WdUtTeUVBSElXa3F0RW1hVUhCczBTUzZXNkZ3?oc=5",
+      "titre": "Citerne mobile d'eau potable : assurer la continuité du service en crise par Salon des Maires et des Collectivités",
+      "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUG9QaHo0V0JnVjVScjVyN3h0cmt2ZWV0dHBGYmN0MUtPVjdHellaYkt1bTBucmFtbHFOTFBmTjRlN1ZndXQ2d2hsSmdsTnpPWFN2QlA4TldVOUVSWm1RNENna21FTFdod2Q3ckxBeGZNZGg5c0xVNXltUW4xSVY1T3lOUVRVd3JUcUl6S0lLV0x0NGlQLW55dTVqTk5BSHgyb0RuYTM3UE55SXYxVW9WdUtTeUVBSElXa3F0RW1hVUhCczBTUzZXNkZ3?oc=5",
+      "image": "",
+      "source": "Actu-Environnement",
+      "date": "2026-11-27T23:09:07+00:00",
       "theme": "Ville"
     },
     {
