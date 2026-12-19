@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-19T20:45:51.980397+00:00",
+  "maj": "2026-12-19T23:40:23.866755+00:00",
   "themes": [
     "Ville",
     "Acteurs",
@@ -13,7 +13,7 @@
       "image": "",
       "source": "Le Parisien",
       "date": "2026-12-17T18:39:18+00:00",
-      "theme": "Ville"
+      "theme": "Acteurs"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1lSW5HLWdHQXRMbzVCQnk3M1B0c3BZdk5JcjllZ1ZYMXpzektublpWdHN5dUZKLUpnTWRHeXV0ZTBSWmhyMkZkZEJIYWduTEdBeVFZd2NzejQta2JBQ2RURzJ0UnFMYnA3b21F?oc=5",
@@ -56,7 +56,7 @@
       "titre": "Marché de Rungis : ce n’est pas (encore) la folie de Noël",
       "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQS0Iwa2ZYVmhzVHJzZ1l4NE5KQThzRXBSejcyX2tTbVFDaUVmY0twOFZCMHZTVkFOTnYyQ3VTbUdjSkhQWTMwYTdvV2pNZjg4al9CMV83OGt6ckhFZ1FjdjhJS1RUNGJob1NtOXBKMUo0T29YTVByRWZORmdpbjVudFd6TWRqMV9jVV96RkJlVnZ5ZzhoS2tOOEYwQTBXY05kczFB?oc=5",
       "image": "",
-      "source": "Franceinfo",
+      "source": "franceinfo",
       "date": "2026-12-15T05:00:03+00:00",
       "theme": "Acteurs"
     },
@@ -77,6 +77,15 @@
       "source": "Le Dauphiné Libéré",
       "date": "2026-12-12T17:55:00+00:00",
       "theme": "Acteurs"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZTlHQmdnMVg2YWRMbXRwd1k1d2RhTEoxbXVxUmF0VnJQV0RmcS1pQ3FNUnF2ekFCMWtfcnZCUGdHZE9oTVg5MENUOEpERVpqMEVBaVZfQ05UQm1nWnNJX1ZFa0tfa3h1UlduX09KZlprX0RuN1ZTb1NfaE9uV3VZQ1hLNHgxRy1i?oc=5",
+      "titre": "PROGRAMME JEUNES DU WEEK-END",
+      "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZTlHQmdnMVg2YWRMbXRwd1k1d2RhTEoxbXVxUmF0VnJQV0RmcS1pQ3FNUnF2ekFCMWtfcnZCUGdHZE9oTVg5MENUOEpERVpqMEVBaVZfQ05UQm1nWnNJX1ZFa0tfa3h1UlduX09KZlprX0RuN1ZTb1NfaE9uV3VZQ1hLNHgxRy1i?oc=5",
+      "image": "",
+      "source": "Red Star Football Club",
+      "date": "2026-12-11T17:04:29+00:00",
+      "theme": "Divers"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQR3pFMXpVM3BjM0dveElNWjdSeXQ5bUFfeTRmWHE2TWtZMXNpbkk0anVvSnljd3ZOZGo4V2JIV1E5V2d3TGloNFNEUkhJajNXWWI2clMzX0twOXlzbVRaS1owa3BNUlpzOEVVelRUVzNCTTFvZW5nUHpBT0JtT2JRQ2dPMzRYTE9tdWJwdHEtNXJuSU9heXdWSllaclBDb2JILVVUU1NSR054Ml9EOUMxUGpOTHR1bzlJaXFVNkdXRmc5YldZSnFaZ2ZoNVE4Ti1aV0pXMFdva3JtQXJxb2ZXa1REODd4MEpMbVF5X3FYZ2MydWtIMDVoZTQ3WUxjdw?oc=5",
@@ -311,6 +320,15 @@
       "source": "Alliancy",
       "date": "2026-11-23T08:00:00+00:00",
       "theme": "Acteurs"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZGF0b3V3eml5ZmRWQzk1U0l3dUlIMXpVZHZCem9xeDNubl93MjlmUzkzY2NSd0kxd2ZqRkRHMXM0SEZKS1M0dmR5cVRHTWJIS1JRaE5pb015MTMzQ3BZSElxSzNpSFlUNHFSbjNfdGtrUXNTWjlJUHMzSmhLaThId3hlaWhDdV8tYUg3Q3NVX0laYTZIYmM1aVR5WGh2VUJXYWJwTDFXUlBpdkFPckVYbThLelBiMkZfYjE4LV9VUmZGa0hKYi1Xd1dCR3RsRy1Jd3c?oc=5",
+      "titre": "Consigne de bouteilles et canettes : les maires invités à reprendre la main - Publi-reportage",
+      "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZGF0b3V3eml5ZmRWQzk1U0l3dUlIMXpVZHZCem9xeDNubl93MjlmUzkzY2NSd0kxd2ZqRkRHMXM0SEZKS1M0dmR5cVRHTWJIS1JRaE5pb015MTMzQ3BZSElxSzNpSFlUNHFSbjNfdGtrUXNTWjlJUHMzSmhLaThId3hlaWhDdV8tYUg3Q3NVX0laYTZIYmM1aVR5WGh2VUJXYWJwTDFXUlBpdkFPckVYbThLelBiMkZfYjE4LV9VUmZGa0hKYi1Xd1dCR3RsRy1Jd3c?oc=5",
+      "image": "",
+      "source": "Actu-Environnement",
+      "date": "2026-11-22T23:04:09+00:00",
+      "theme": "Ville"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNd0x1R01vZTYwRzI3ckdPN1NmcGJadnc2Y1F2TWFiSVJVTlIzZXAxMkJOX0lYd0lTZUdtYXYyUHZZLS1YSVpMUDBEdDFteUhEVG1uekx5YXAyYU5ZaFhxWjUydldmU1YxNGk0R25kVnRuRXBtcm11TTBqX254UVk5TV9iOTFkNWtyZ2t2MWVPX0MxTFBhVTZsbGpwMHpMcGNwWGhMRUVEV2dyWmVDVERxOHk1RERvS3JtdXYzbmtUWEx0ODNwRUxHaERMaGhSR3pDRDNJUml2MkZiRlFlRUZSYnhtNnV2eklpXzBrWU9Kb3RZNVJ5NGRBcWRReXlXbktaVnFQS2pSZEhvV0xhVjRuM2puMlZBYzhYRzluOFotSkhYY0hxVXBV?oc=5",
