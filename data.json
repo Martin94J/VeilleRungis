@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-21T09:57:15.250566+00:00",
+  "maj": "2026-12-21T20:39:25.253130+00:00",
   "themes": [
     "Ville",
     "Acteurs",
@@ -13,15 +13,6 @@
       "image": "",
       "source": "RMC",
       "date": "2026-12-21T06:47:12+00:00",
-      "theme": "Ville"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOVM4ZFNOMEtZRzRVZjl2MERRYVhDTW9fMHpSV0Y5QmFnMnZsLTJxTU1GWmNfNEM4OWh5Rlo0NkhZczF6d1QzbENLdGszWnhVbmZ1V3lXZWFLTnQ5ZldLMFlzRWRiZ0pCNXAwT2V5Y0JLSmtGNkd6NHRpXzRqWkZQQUNWamh4YVdQMFBTelBONEZUUTVwdjdzZkhrRnYzSmpOdkMwaHdrbHlQOWFmQ0FQODA4bjRNZw?oc=5",
-      "titre": "Comment le Grand Marché de Toulouse veut devenir « la locomotive de la transition alimentaire régionale »",
-      "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOVM4ZFNOMEtZRzRVZjl2MERRYVhDTW9fMHpSV0Y5QmFnMnZsLTJxTU1GWmNfNEM4OWh5Rlo0NkhZczF6d1QzbENLdGszWnhVbmZ1V3lXZWFLTnQ5ZldLMFlzRWRiZ0pCNXAwT2V5Y0JLSmtGNkd6NHRpXzRqWkZQQUNWamh4YVdQMFBTelBONEZUUTVwdjdzZkhrRnYzSmpOdkMwaHdrbHlQOWFmQ0FQODA4bjRNZw?oc=5",
-      "image": "",
-      "source": "La Lettre M",
-      "date": "2026-12-21T05:41:34+00:00",
       "theme": "Acteurs"
     },
     {
@@ -97,12 +88,12 @@
       "theme": "Acteurs"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNkpyQlB2cWcxcnRpeHdGZ2pPOXhudm1UN3IwRENiUFRMUi1uc0Q3MjB2ejVFMFFyOTlka1h5TGV3bmoxRFdoMVh0WFlwSWpjM2hhRmptaVd0TE9wYmxMYVp5amFIVEg2dWlUMFp0RkVRWndZYWJ0WGN6cjB6LVNpVlAxWFdtQktYd1paaU5sRjVkeWdHUHNFSHg4OEh2azFZY215LVhrOUx5aXNISm55YUdGZGNzRmlfVmhod052VzdDNE9Bd1VF?oc=5",
+      "id": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTC1Samtzb0h3d3FLZFpuMjZSY1h2TFZxeVNNWU9waUlCX01DMFgwbGpETmFNSjE4a1FldnF5U1ZfVFJzSjJpbldydXZBeGtaMXZhLUtZMGVMMFpzZmVSRVFoMTQxR2pGQmVyQTE5RHRmZUNYZGRlcGd4dFdwY3pyZFFoVG1aMm5wckVQU2g5cGdVS19LekEzN1lraEZWRl9vX1dfUkRmM09acS1VZ0FFWURTQnRkZ0ROQzZKb2swOWE2N2M?oc=5",
       "titre": "Consommation. Au marché de Rungis, le commerce de gros se réinvente à l'ère du tout-livraison",
-      "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNkpyQlB2cWcxcnRpeHdGZ2pPOXhudm1UN3IwRENiUFRMUi1uc0Q3MjB2ejVFMFFyOTlka1h5TGV3bmoxRFdoMVh0WFlwSWpjM2hhRmptaVd0TE9wYmxMYVp5amFIVEg2dWlUMFp0RkVRWndZYWJ0WGN6cjB6LVNpVlAxWFdtQktYd1paaU5sRjVkeWdHUHNFSHg4OEh2azFZY215LVhrOUx5aXNISm55YUdGZGNzRmlfVmhod052VzdDNE9Bd1VF?oc=5",
+      "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTC1Samtzb0h3d3FLZFpuMjZSY1h2TFZxeVNNWU9waUlCX01DMFgwbGpETmFNSjE4a1FldnF5U1ZfVFJzSjJpbldydXZBeGtaMXZhLUtZMGVMMFpzZmVSRVFoMTQxR2pGQmVyQTE5RHRmZUNYZGRlcGd4dFdwY3pyZFFoVG1aMm5wckVQU2g5cGdVS19LekEzN1lraEZWRl9vX1dfUkRmM09acS1VZ0FFWURTQnRkZ0ROQzZKb2swOWE2N2M?oc=5",
       "image": "",
-      "source": "L'Est Républicain",
-      "date": "2026-12-13T06:10:00+00:00",
+      "source": "Le Dauphiné Libéré",
+      "date": "2026-12-13T08:00:00+00:00",
       "theme": "Acteurs"
     },
     {
@@ -111,8 +102,8 @@
       "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPelBqaTB6RDFVNXJ5Z2doMFZmTzN0YTZvQWt1UXNKYjRyNlVNWDhiaTItVHNMcjh4MzgwLWlZVUM4RDd2WVU3OHhFeVBNODRQZEluWUdIS0ZzOVJGdmIwMVlyM0F0Skl2OEhhVUx5ZFc3WGpoektIbkRGUi02VTlEcmhtWkhmYkJiTEtSSlFiX0dnQnNpcjllcm1SRmFzX09yVF93bDEzT0pZTVZZbl9vdF9NUW9FUHIxSVFBMjhVMmR6WjZ5Z09WVXF5X1dkNENhVW9aeVFOcG5WVDA?oc=5",
       "image": "",
       "source": "Le Dauphiné Libéré",
-      "date": "2026-12-12T17:55:00+00:00",
-      "theme": "Acteurs"
+      "date": "2026-12-12T08:00:00+00:00",
+      "theme": "Divers"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQR3pFMXpVM3BjM0dveElNWjdSeXQ5bUFfeTRmWHE2TWtZMXNpbkk0anVvSnljd3ZOZGo4V2JIV1E5V2d3TGloNFNEUkhJajNXWWI2clMzX0twOXlzbVRaS1owa3BNUlpzOEVVelRUVzNCTTFvZW5nUHpBT0JtT2JRQ2dPMzRYTE9tdWJwdHEtNXJuSU9heXdWSllaclBDb2JILVVUU1NSR054Ml9EOUMxUGpOTHR1bzlJaXFVNkdXRmc5YldZSnFaZ2ZoNVE4Ti1aV0pXMFdva3JtQXJxb2ZXa1REODd4MEpMbVF5X3FYZ2MydWtIMDVoZTQ3WUxjdw?oc=5",
@@ -169,21 +160,12 @@
       "theme": "Acteurs"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOT1Bfdk1GemNsdEl1WHBSUEhSY3N2aXB4b2hYZTllSmlXNVFtUWhGa0ZROHZ4ZFBBa1djbUlUZkpsa2RPc0NiOElmdlRJNzJ0alpjVkxQM2NxSFZGdkZQcUdFWUpWVF9rNXUwVi1pRDBheWZFV3hpSVBpdW85cVcwVUdJdlhwY1FxRW5xTDlIQUlDa3k1MzdBTElXMkRmS1RYakRvQnc2cw?oc=5",
-      "titre": "Rungis (94150) - Résultats de l'élection présidentielle 2027",
-      "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOT1Bfdk1GemNsdEl1WHBSUEhSY3N2aXB4b2hYZTllSmlXNVFtUWhGa0ZROHZ4ZFBBa1djbUlUZkpsa2RPc0NiOElmdlRJNzJ0alpjVkxQM2NxSFZGdkZQcUdFWUpWVF9rNXUwVi1pRDBheWZFV3hpSVBpdW85cVcwVUdJdlhwY1FxRW5xTDlIQUlDa3k1MzdBTElXMkRmS1RYakRvQnc2cw?oc=5",
-      "image": "",
-      "source": "Le Figaro",
-      "date": "2026-12-09T12:34:05+00:00",
-      "theme": "Ville"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcldMNjZxbXNLcmNJQkNsQnFyWUF1eE9zSTBIUFg0SnIyc1RyVjV1RGRiQU1MakNNNGFpN3JDMVpweUFIUHo4NGFmTmZzUU1abHVUWTdnM05OX3o0VXRRbFBGaXM3T0tWWmVNN1BvUFBNVWhtdDJkVXFCTWtUN1M5ZzVka3pXRUxyRFN6ejRWY2lLMTc3aFlsOFhja04zVEdsYVQ4a0VqWDJsZ3hOM2xpQ01FbDVUdWhsdHJJQg?oc=5",
       "titre": "Califrais engagée pour une supply chain décarbonée grâce à l’IA",
       "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcldMNjZxbXNLcmNJQkNsQnFyWUF1eE9zSTBIUFg0SnIyc1RyVjV1RGRiQU1MakNNNGFpN3JDMVpweUFIUHo4NGFmTmZzUU1abHVUWTdnM05OX3o0VXRRbFBGaXM3T0tWWmVNN1BvUFBNVWhtdDJkVXFCTWtUN1M5ZzVka3pXRUxyRFN6ejRWY2lLMTc3aFlsOFhja04zVEdsYVQ4a0VqWDJsZ3hOM2xpQ01FbDVUdWhsdHJJQg?oc=5",
       "image": "",
       "source": "ADEME Infos",
-      "date": "2026-12-09T08:46:04+00:00",
+      "date": "2026-12-09T08:00:00+00:00",
       "theme": "Acteurs"
     },
     {
@@ -193,6 +175,15 @@
       "image": "",
       "source": "Citoyens.com",
       "date": "2026-12-07T08:00:00+00:00",
+      "theme": "Acteurs"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMEFZcDliSzJvZ3hyTVNFV2E2dWItOHhvekVRZUhzdWVDQURQZjZwSDRELWdkaWpTa1JGZ2JiNGhnNFlBcDlGTE1MQ0lLalhidVI1dmlQYWJDc1REUFl1RlZSZnZ2LWdWalJMR2ttUUo2djlUaXdMQzdqcHQwOENJQWNlVGh0WktFbi1rR1V2UkozNHBPbDA2d0d3T2dKQlpJekxTYXk4Y0FiNWplRVcta2RRNXFyM0RiTGNyTlJKcUVtQQ?oc=5",
+      "titre": "Sapins de Noël, Valhor et le marché de Rungis lancent la saison",
+      "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMEFZcDliSzJvZ3hyTVNFV2E2dWItOHhvekVRZUhzdWVDQURQZjZwSDRELWdkaWpTa1JGZ2JiNGhnNFlBcDlGTE1MQ0lLalhidVI1dmlQYWJDc1REUFl1RlZSZnZ2LWdWalJMR2ttUUo2djlUaXdMQzdqcHQwOENJQWNlVGh0WktFbi1rR1V2UkozNHBPbDA2d0d3T2dKQlpJekxTYXk4Y0FiNWplRVcta2RRNXFyM0RiTGNyTlJKcUVtQQ?oc=5",
+      "image": "",
+      "source": "Le Chasseur Français",
+      "date": "2026-12-06T16:02:51+00:00",
       "theme": "Acteurs"
     },
     {
@@ -223,15 +214,6 @@
       "theme": "Acteurs"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWXdiNE5CTkZzeDlmWHRuc0RhWGFieW1mcWF0NzFXNzJXWVV3WkdpQVNxSi1GN3lzbkthQkxBd2ZoOC1VcmVVR1pmWVp6M0w0eXpwOS16R3ZWc0cyYVZJelZyYi1VS3hhMG1VWVJEUjBEdnVqc0YtMmhCNzR2Y19yaDFIUkxuZXQ5N3NhSE40VDFTc3k3QmdPOVJTcHdqNGw0WS11SlVrTQ?oc=5",
-      "titre": "Le commerce de gros se mobilise pour l'emploi des personnes handicapées",
-      "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWXdiNE5CTkZzeDlmWHRuc0RhWGFieW1mcWF0NzFXNzJXWVV3WkdpQVNxSi1GN3lzbkthQkxBd2ZoOC1VcmVVR1pmWVp6M0w0eXpwOS16R3ZWc0cyYVZJelZyYi1VS3hhMG1VWVJEUjBEdnVqc0YtMmhCNzR2Y19yaDFIUkxuZXQ5N3NhSE40VDFTc3k3QmdPOVJTcHdqNGw0WS11SlVrTQ?oc=5",
-      "image": "",
-      "source": "Zepros Restauration",
-      "date": "2026-12-02T08:00:00+00:00",
-      "theme": "Acteurs"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORTY1ODFxYk8weWZSczA3Q05KS3ZTai16TGtLWnZWSVZjd0RvUU9BUjVkSVRzWVhRRks4SE1ubl9fUDZYbERrSDdkYTBMMW83WDNGNXpDWHNEeVdYWW1WOEE0WFpZVzVXLThJU1oxSkJBbG0wMWVvUlVmTnU5UGFfYUNQSVh1Q1Q2TFdVdjItU1RuOEtFbVd2QUZZbWJ1VFJyMHNEVlowVmZYd1FwdE5WVWloVzZoenhqYkFfbnQ0bk9JZWd5eF9kTmZ2WQ?oc=5",
       "titre": "Val-d'Oise : Agoralim, ce « Rungis du nord » qui suscite l'appétit des élus locaux",
       "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORTY1ODFxYk8weWZSczA3Q05KS3ZTai16TGtLWnZWSVZjd0RvUU9BUjVkSVRzWVhRRks4SE1ubl9fUDZYbERrSDdkYTBMMW83WDNGNXpDWHNEeVdYWW1WOEE0WFpZVzVXLThJU1oxSkJBbG0wMWVvUlVmTnU5UGFfYUNQSVh1Q1Q2TFdVdjItU1RuOEtFbVd2QUZZbWJ1VFJyMHNEVlowVmZYd1FwdE5WVWloVzZoenhqYkFfbnQ0bk9JZWd5eF9kTmZ2WQ?oc=5",
@@ -239,6 +221,15 @@
       "source": "Les Echos",
       "date": "2026-12-01T08:00:00+00:00",
       "theme": "Ville"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSDBaQ1Voekw4Tm9FNlhJeXBEdzdfTU0wRmM3eVk5R2tYQ2QyZWFEMy1xbjY0UUNRMTdsdUhOdmprNXhTc1NoQWdZNndSVXlIVV9Db2w3cFloTXRpb195anRVMWhhWDZUNU83UnctQ08tUUNnRGIySlRnbzZYTUpMenNLS2xFTExlY3VEdXp3bDE2U3pOTmxfT3FCNE5kQTZ3T3dUdENQUQ?oc=5",
+      "titre": "Les perturbations RATP et SNCF à Paris et en Île-de-France cette semaine",
+      "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSDBaQ1Voekw4Tm9FNlhJeXBEdzdfTU0wRmM3eVk5R2tYQ2QyZWFEMy1xbjY0UUNRMTdsdUhOdmprNXhTc1NoQWdZNndSVXlIVV9Db2w3cFloTXRpb195anRVMWhhWDZUNU83UnctQ08tUUNnRGIySlRnbzZYTUpMenNLS2xFTExlY3VEdXp3bDE2U3pOTmxfT3FCNE5kQTZ3T3dUdENQUQ?oc=5",
+      "image": "",
+      "source": "20 Minutes",
+      "date": "2026-11-30T08:00:00+00:00",
+      "theme": "Acteurs"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQTBSNjhOTFJZY0dIemR4a3J4N2YtUUluYXNKbHdfSXdMcXpFYjN1bl9VUFZWeXV3UDBBVFRCcmlNczBPLVpReUV1dWI3OVVfVlBXbkpld0FKMXhKQ2hYUldqbTlqNUl1Mjc4TFNNUUN1cXJKY2lydVV4Umh3aDVXVGdad242V2NVUEdiM2FZYWw5b29EWWdrQw?oc=5",
@@ -309,6 +300,15 @@
       "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTEdhNzRIY2dXVHBlXzN5cmkxdTNSMUFXd0VnQ1VJbmg5NjdZVHBzTDVEZGZXYVdVMHhGZUhIRktieUp4RGdzNTYweTRCdnQ1RU05WnV3eGFnTWNXSy1iZG9yenVyUlJ6Z3loNU5VVFkxOHpRX2h0aFRKOXZDZkdYMnRjWklWSHdjQVlRamwycHlJUmQwTUQ5NFA4VC0xRWhHNjVGVXIydWl5bXZuNDByM0poVk9sLVdybFozMENaTWlJeTdYUlptRVV6N2wtTkRLckROT1JLbFBLalNzYUtxdzRqdTE?oc=5",
       "image": "",
       "source": "Le Moniteur",
+      "date": "2026-11-25T08:00:00+00:00",
+      "theme": "Acteurs"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYWtHZnJuNVdWOE1KeTlBMEg1WEdwZ0lPcUE1T1dJUFRYY0ZVQTFzZy1WZUlRZjFscWNnSXpHVTM3RDZWMFdnRF9ubi15eldkV0wyQU91X0dtUENYWDkyczRvM1RnNWpDSENKcndCYnBmVTAyN3kzbFpXd3dOSTRJSkU5d1dZMlhkM1ZiU1YwZDlJMjVQWmc?oc=5",
+      "titre": "Commerce | Paris Select : une nouvelle identité visuelle pour ses 50 ans",
+      "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYWtHZnJuNVdWOE1KeTlBMEg1WEdwZ0lPcUE1T1dJUFRYY0ZVQTFzZy1WZUlRZjFscWNnSXpHVTM3RDZWMFdnRF9ubi15eldkV0wyQU91X0dtUENYWDkyczRvM1RnNWpDSENKcndCYnBmVTAyN3kzbFpXd3dOSTRJSkU5d1dZMlhkM1ZiU1YwZDlJMjVQWmc?oc=5",
+      "image": "",
+      "source": "Horizons-journal",
       "date": "2026-11-25T08:00:00+00:00",
       "theme": "Acteurs"
     },
