@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-25T00:59:27.388911+00:00",
+  "maj": "2026-12-25T09:44:24.178357+00:00",
   "themes": [
     "Ville",
     "Acteurs",
@@ -7,11 +7,20 @@
   ],
   "actus": [
     {
-      "id": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNc2ZMVktoVkl6RjA5eFhHV05JbW96RURXNGVwb0xXaWZqS1hJNG1ORnlHRHJRcGp2blp2SllGdnJwM3AxUnlaTWVkQm5XUDNYS1UxeXZ0bnVLekFCbWNkMnhxV0lJR29nSDBFSUpSY1FYVlpTVkt6MzkwRGN4YVMyclNrVVJXbUtva2Z4RWp4OHlsNW9hMUlHVC1BNVh0RXdKS2pSWnpsczVrenhwbllqTE4zMmVsNlJEZEFnRDFoZ1R4RVh2TnJkSGRtZDZFU1pRYkpyRVNKNUNISlZhVkxTVXZtcFBfWk50Rk5DakhlSW45QjQ3N0pMNXFKUndIQVZuTWc?oc=5",
-      "titre": "Une “atteinte grave aux terroirs” : Donald Trump menace notamment les fromages français d’une concurrence de leur label AOP",
-      "lien": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNc2ZMVktoVkl6RjA5eFhHV05JbW96RURXNGVwb0xXaWZqS1hJNG1ORnlHRHJRcGp2blp2SllGdnJwM3AxUnlaTWVkQm5XUDNYS1UxeXZ0bnVLekFCbWNkMnhxV0lJR29nSDBFSUpSY1FYVlpTVkt6MzkwRGN4YVMyclNrVVJXbUtva2Z4RWp4OHlsNW9hMUlHVC1BNVh0RXdKS2pSWnpsczVrenhwbllqTE4zMmVsNlJEZEFnRDFoZ1R4RVh2TnJkSGRtZDZFU1pRYkpyRVNKNUNISlZhVkxTVXZtcFBfWk50Rk5DakhlSW45QjQ3N0pMNXFKUndIQVZuTWc?oc=5",
+      "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMkhERHc5UEZQTWlUeG9saldBcTVFX2dWXzl3S1pYdE51UjliZWtzbUduUHM4ZFNKRHhidE9YRl9Lc3VQWE5XWklaR1FTUmsxbEpNX0t0bE5OaXVxMkk3ejJCLUltbWZHY1NuY3hkWkt2Nkladm9rX2NqVTV6WFJOY0FoNmU3aXdrdzdEZWdZWlA0YnlZRVhrRFdsTktvanV0TXJVdDUtd3JhbnY0WVh0b2JpdFM?oc=5",
+      "titre": "Athis-Mons : Jam Fusion, des confitures mêlant fruits et originalité",
+      "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMkhERHc5UEZQTWlUeG9saldBcTVFX2dWXzl3S1pYdE51UjliZWtzbUduUHM4ZFNKRHhidE9YRl9Lc3VQWE5XWklaR1FTUmsxbEpNX0t0bE5OaXVxMkk3ejJCLUltbWZHY1NuY3hkWkt2Nkladm9rX2NqVTV6WFJOY0FoNmU3aXdrdzdEZWdZWlA0YnlZRVhrRFdsTktvanV0TXJVdDUtd3JhbnY0WVh0b2JpdFM?oc=5",
       "image": "",
-      "source": "L'Yonne Républicaine",
+      "source": "mesinfos",
+      "date": "2026-12-25T06:57:00+00:00",
+      "theme": "Acteurs"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPRWlTaGlTVXZINkFXdjRWTzJ1eks4TEI5QXRWbHpGOEZBcGRlQVZhcENFWXpNc1dhWXFMbnVISXhzNHMwa09WSFkwYTJzR1pFODlpcUNld0ZUY0ZIVWVnZ1lwQ19CeDZldHBqYkJkeGo4UEF0VjloTGZBQ251ZnAzX09aVHo4bDZVMGJtdnJuc2RuX1BtZDhacmd3UjAzWk9zZ1VSOUJ1dDdhTHN2QUdhRWJ3NWZxVTNINllLck5wVUptRWtwTWhSQ3R1OXZ3NHFVdlV5dEN1N3BRQ2RjMV9kUF9SWDNoZEg5VkxjUGl2RHJKOVRiMUFIRWF5UmNaMC1CalhXT184NmM?oc=5",
+      "titre": "Une “atteinte grave aux terroirs” : Donald Trump menace notamment les fromages français d’une concurrence de leur label AOP",
+      "lien": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPRWlTaGlTVXZINkFXdjRWTzJ1eks4TEI5QXRWbHpGOEZBcGRlQVZhcENFWXpNc1dhWXFMbnVISXhzNHMwa09WSFkwYTJzR1pFODlpcUNld0ZUY0ZIVWVnZ1lwQ19CeDZldHBqYkJkeGo4UEF0VjloTGZBQ251ZnAzX09aVHo4bDZVMGJtdnJuc2RuX1BtZDhacmd3UjAzWk9zZ1VSOUJ1dDdhTHN2QUdhRWJ3NWZxVTNINllLck5wVUptRWtwTWhSQ3R1OXZ3NHFVdlV5dEN1N3BRQ2RjMV9kUF9SWDNoZEg5VkxjUGl2RHJKOVRiMUFIRWF5UmNaMC1CalhXT184NmM?oc=5",
+      "image": "",
+      "source": "Le Populaire du Centre",
       "date": "2026-12-24T18:36:00+00:00",
       "theme": "Ville"
     },
@@ -79,6 +88,15 @@
       "theme": "Divers"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPdzN1cGJtNzFCNzhXZ3pMcnR2OWZXTGE5NG5adllXUzZCcUhYOTBzRUVqTVMyenhNbGFqcWJTVTFZVXVNOG5teXBYZ0FnUklkcmEtNHhTN0pHYU9YejlpbnJ4cEZMWGZGcTFabTZnWmx4bWF1N09Na3VhRnNMN2MwQVVjaWJwWnpkQmdYaDBiU0NxeFR1RGpRZVdIdFFHdU1ROC1weDhlVXhDRGVyaWQ1NGl2aDhYZ3FRT0J5SkhCeDFsSTJkYlhteE1xNWp4SEt5dkRoeGdMMmdwZmlpVVRwTkROQjI4ZXhKeHA5NTg4b2JNWWw5ZHc0?oc=5",
+      "titre": "Budget serré mais envie de se faire plaisir : le marché de Rungis se prépare au grand rush de Noël",
+      "lien": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPdzN1cGJtNzFCNzhXZ3pMcnR2OWZXTGE5NG5adllXUzZCcUhYOTBzRUVqTVMyenhNbGFqcWJTVTFZVXVNOG5teXBYZ0FnUklkcmEtNHhTN0pHYU9YejlpbnJ4cEZMWGZGcTFabTZnWmx4bWF1N09Na3VhRnNMN2MwQVVjaWJwWnpkQmdYaDBiU0NxeFR1RGpRZVdIdFFHdU1ROC1weDhlVXhDRGVyaWQ1NGl2aDhYZ3FRT0J5SkhCeDFsSTJkYlhteE1xNWp4SEt5dkRoeGdMMmdwZmlpVVRwTkROQjI4ZXhKeHA5NTg4b2JNWWw5ZHc0?oc=5",
+      "image": "",
+      "source": "RMC",
+      "date": "2026-12-21T06:47:12+00:00",
+      "theme": "Acteurs"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONnpCUTlrSHRCSjR1N2hIbjZkd2cxR1R3Z1VXNzEydzdUR2xsSEUzazQ1QTlSYklmei1BRmpRZlFlWlFCN0VwcUJ1T3MyVDZiOURBLXhfanJuMVowT20xQTBqOFA1MWNHeDNUMnNGNUZrN0NPY0VMRURWSGhfX042cExDYUJUbUJQemdBb0tSV05PWjRmREE5LUNoYXdWVHNrTU5GaFVmTQ?oc=5",
       "titre": "Haute-Garonne - Centrakor dépose une offre pour reprendre 88 magasins du groupe Gifi",
       "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONnpCUTlrSHRCSjR1N2hIbjZkd2cxR1R3Z1VXNzEydzdUR2xsSEUzazQ1QTlSYklmei1BRmpRZlFlWlFCN0VwcUJ1T3MyVDZiOURBLXhfanJuMVowT20xQTBqOFA1MWNHeDNUMnNGNUZrN0NPY0VMRURWSGhfX042cExDYUJUbUJQemdBb0tSV05PWjRmREE5LUNoYXdWVHNrTU5GaFVmTQ?oc=5",
@@ -130,7 +148,7 @@
       "image": "",
       "source": "Le Parisien",
       "date": "2026-12-17T18:39:18+00:00",
-      "theme": "Ville"
+      "theme": "Acteurs"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMixwJBVV95cUxNUlZ2MmF2bWtkSmUyTGVfcC1lTG5QQVVCSXQ1YXNCc3FRdF9NYTgxbExRRnNFT3FoYmVPZ1pQdEk1WjAtcEdTMEJYUWUxOVBTajdsVUFjNjBpc2R6UTB2dmdRSDFlLUFnWlYzX2N3OEVBVHhSLUxpM3ZRejE5ckltVFFZSzhpazZsZlpDbXlGY2F3c2p6U21JdkdOTk1tb3RTMkJveUMxVENTVl9xakVkQmJiVzYybmhfb2tOYmtQMzE4WEgybW9ySlR1MTFpR2NUWk50dERYN0pUOTU5Nl91azVrTFNfcHU1aGduNjh0S1FkbmV0eG9zYWdlTks3TWhGVkt0aUNyS1Flb1k0N0g0YjVYWUczMkx2b3RLejZ2MmppdVk1cnRmY1UwNG1JdF9CZXZxSVZtWWFBUEFLYnlqV05mcDE3eGs?oc=5",
@@ -148,7 +166,7 @@
       "image": "",
       "source": "Horizons-journal",
       "date": "2026-12-15T21:37:18+00:00",
-      "theme": "Divers"
+      "theme": "Acteurs"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQS0Iwa2ZYVmhzVHJzZ1l4NE5KQThzRXBSejcyX2tTbVFDaUVmY0twOFZCMHZTVkFOTnYyQ3VTbUdjSkhQWTMwYTdvV2pNZjg4al9CMV83OGt6ckhFZ1FjdjhJS1RUNGJob1NtOXBKMUo0T29YTVByRWZORmdpbjVudFd6TWRqMV9jVV96RkJlVnZ5ZzhoS2tOOEYwQTBXY05kczFB?oc=5",
@@ -268,15 +286,6 @@
       "theme": "Acteurs"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWXdiNE5CTkZzeDlmWHRuc0RhWGFieW1mcWF0NzFXNzJXWVV3WkdpQVNxSi1GN3lzbkthQkxBd2ZoOC1VcmVVR1pmWVp6M0w0eXpwOS16R3ZWc0cyYVZJelZyYi1VS3hhMG1VWVJEUjBEdnVqc0YtMmhCNzR2Y19yaDFIUkxuZXQ5N3NhSE40VDFTc3k3QmdPOVJTcHdqNGw0WS11SlVrTQ?oc=5",
-      "titre": "Le commerce de gros se mobilise pour l'emploi des personnes handicapées",
-      "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWXdiNE5CTkZzeDlmWHRuc0RhWGFieW1mcWF0NzFXNzJXWVV3WkdpQVNxSi1GN3lzbkthQkxBd2ZoOC1VcmVVR1pmWVp6M0w0eXpwOS16R3ZWc0cyYVZJelZyYi1VS3hhMG1VWVJEUjBEdnVqc0YtMmhCNzR2Y19yaDFIUkxuZXQ5N3NhSE40VDFTc3k3QmdPOVJTcHdqNGw0WS11SlVrTQ?oc=5",
-      "image": "",
-      "source": "Zepros Restauration",
-      "date": "2026-12-02T08:00:00+00:00",
-      "theme": "Acteurs"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORTY1ODFxYk8weWZSczA3Q05KS3ZTai16TGtLWnZWSVZjd0RvUU9BUjVkSVRzWVhRRks4SE1ubl9fUDZYbERrSDdkYTBMMW83WDNGNXpDWHNEeVdYWW1WOEE0WFpZVzVXLThJU1oxSkJBbG0wMWVvUlVmTnU5UGFfYUNQSVh1Q1Q2TFdVdjItU1RuOEtFbVd2QUZZbWJ1VFJyMHNEVlowVmZYd1FwdE5WVWloVzZoenhqYkFfbnQ0bk9JZWd5eF9kTmZ2WQ?oc=5",
       "titre": "Val-d'Oise : Agoralim, ce « Rungis du nord » qui suscite l'appétit des élus locaux",
       "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORTY1ODFxYk8weWZSczA3Q05KS3ZTai16TGtLWnZWSVZjd0RvUU9BUjVkSVRzWVhRRks4SE1ubl9fUDZYbERrSDdkYTBMMW83WDNGNXpDWHNEeVdYWW1WOEE0WFpZVzVXLThJU1oxSkJBbG0wMWVvUlVmTnU5UGFfYUNQSVh1Q1Q2TFdVdjItU1RuOEtFbVd2QUZZbWJ1VFJyMHNEVlowVmZYd1FwdE5WVWloVzZoenhqYkFfbnQ0bk9JZWd5eF9kTmZ2WQ?oc=5",
@@ -337,24 +346,6 @@
       "image": "",
       "source": "ladepeche.fr",
       "date": "2026-11-27T08:00:00+00:00",
-      "theme": "Acteurs"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTEdhNzRIY2dXVHBlXzN5cmkxdTNSMUFXd0VnQ1VJbmg5NjdZVHBzTDVEZGZXYVdVMHhGZUhIRktieUp4RGdzNTYweTRCdnQ1RU05WnV3eGFnTWNXSy1iZG9yenVyUlJ6Z3loNU5VVFkxOHpRX2h0aFRKOXZDZkdYMnRjWklWSHdjQVlRamwycHlJUmQwTUQ5NFA4VC0xRWhHNjVGVXIydWl5bXZuNDByM0poVk9sLVdybFozMENaTWlJeTdYUlptRVV6N2wtTkRLckROT1JLbFBLalNzYUtxdzRqdTE?oc=5",
-      "titre": "Goussainville : une place dans le paysage alimentaire pour Agoralim",
-      "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTEdhNzRIY2dXVHBlXzN5cmkxdTNSMUFXd0VnQ1VJbmg5NjdZVHBzTDVEZGZXYVdVMHhGZUhIRktieUp4RGdzNTYweTRCdnQ1RU05WnV3eGFnTWNXSy1iZG9yenVyUlJ6Z3loNU5VVFkxOHpRX2h0aFRKOXZDZkdYMnRjWklWSHdjQVlRamwycHlJUmQwTUQ5NFA4VC0xRWhHNjVGVXIydWl5bXZuNDByM0poVk9sLVdybFozMENaTWlJeTdYUlptRVV6N2wtTkRLckROT1JLbFBLalNzYUtxdzRqdTE?oc=5",
-      "image": "",
-      "source": "Le Moniteur",
-      "date": "2026-11-25T08:00:00+00:00",
-      "theme": "Acteurs"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYWtHZnJuNVdWOE1KeTlBMEg1WEdwZ0lPcUE1T1dJUFRYY0ZVQTFzZy1WZUlRZjFscWNnSXpHVTM3RDZWMFdnRF9ubi15eldkV0wyQU91X0dtUENYWDkyczRvM1RnNWpDSENKcndCYnBmVTAyN3kzbFpXd3dOSTRJSkU5d1dZMlhkM1ZiU1YwZDlJMjVQWmc?oc=5",
-      "titre": "Commerce | Paris Select : une nouvelle identité visuelle pour ses 50 ans",
-      "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYWtHZnJuNVdWOE1KeTlBMEg1WEdwZ0lPcUE1T1dJUFRYY0ZVQTFzZy1WZUlRZjFscWNnSXpHVTM3RDZWMFdnRF9ubi15eldkV0wyQU91X0dtUENYWDkyczRvM1RnNWpDSENKcndCYnBmVTAyN3kzbFpXd3dOSTRJSkU5d1dZMlhkM1ZiU1YwZDlJMjVQWmc?oc=5",
-      "image": "",
-      "source": "Horizons-journal",
-      "date": "2026-11-25T08:00:00+00:00",
       "theme": "Acteurs"
     }
   ],
