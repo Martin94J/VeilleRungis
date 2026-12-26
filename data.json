@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-26T17:12:14.490175+00:00",
+  "maj": "2026-12-26T21:15:43.497812+00:00",
   "themes": [
     "Ville",
     "Acteurs",
@@ -223,15 +223,6 @@
       "theme": "Acteurs"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPTHFuaEhlS3pyM3g1SDZTaEVnaFZkVE1tSWFfY2hnVzFnekI4SFM4eF9SaGFNc0tPUlRmVkd5UjU5amVaQ19JZFRlZV83OXJoU3Z3cGUzU1dvS09TQlNwS3U1NGVQemlIZXg2S2xXb0NHWHFOSUNUYTdVTk5IbkdVc0RWVUxaZ0t5Rk1UaHlzVGJhdnlxM09fLW4wQUNSNTB3bDJkeTU0MTdfaHZ5dGprTzQ1UXFYbVNJWnJjYVhXRnNqVTZheVpTMkk2eE1Cc0xkdUZWSVZtRV9oenVybGhlck1oVnBVMTBRSTRRWjFDNHI4ajhIVXB2MXlsWEg3bC1CbFNNcExBUDRSMEtVYlhJYkJ1WjJCR0w3cHRBVUE1NVlkNlZQaDNrdEMyWnBtVHpCZnpHZQ?oc=5",
-      "titre": "Le grossiste alimentaire Pomona renforce son ancrage en Normandie avec le rachat d’Harcourtoise de distribution",
-      "lien": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPTHFuaEhlS3pyM3g1SDZTaEVnaFZkVE1tSWFfY2hnVzFnekI4SFM4eF9SaGFNc0tPUlRmVkd5UjU5amVaQ19JZFRlZV83OXJoU3Z3cGUzU1dvS09TQlNwS3U1NGVQemlIZXg2S2xXb0NHWHFOSUNUYTdVTk5IbkdVc0RWVUxaZ0t5Rk1UaHlzVGJhdnlxM09fLW4wQUNSNTB3bDJkeTU0MTdfaHZ5dGprTzQ1UXFYbVNJWnJjYVhXRnNqVTZheVpTMkk2eE1Cc0xkdUZWSVZtRV9oenVybGhlck1oVnBVMTBRSTRRWjFDNHI4ajhIVXB2MXlsWEg3bC1CbFNNcExBUDRSMEtVYlhJYkJ1WjJCR0w3cHRBVUE1NVlkNlZQaDNrdEMyWnBtVHpCZnpHZQ?oc=5",
-      "image": "",
-      "source": "Ouest-France",
-      "date": "2026-12-10T08:00:00+00:00",
-      "theme": "Acteurs"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPNGdzV2VYQnhLVlh0VmY4UmFrSFdXMHZreFQzSDZKMjRlOFhZU3plVGJiOXozSFIwYlJHbmU1MGl1R1JQWXN4OTROcldNb0ZvTF9CSFg3ZjQzbXk3eVFvdVdYVFpOMmVpVnBfM1IwYTViYmxKQVRyRGJpRmVLanltU3pJRmhfVTB3STZwMTRPU05HQUphcnctYUJWUzcxZ3c4cXRfQzVtaW03YUo3bHZHN3R3QUk2RnAzMS1qUHdUQlpxRGdvakwzZ1RzMmN5NjRkaUtjUV81TkZia0FwSEE?oc=5",
       "titre": "Noël se prépare au marché de Rungis : les coulisses des fêtes de fin d’année",
       "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPNGdzV2VYQnhLVlh0VmY4UmFrSFdXMHZreFQzSDZKMjRlOFhZU3plVGJiOXozSFIwYlJHbmU1MGl1R1JQWXN4OTROcldNb0ZvTF9CSFg3ZjQzbXk3eVFvdVdYVFpOMmVpVnBfM1IwYTViYmxKQVRyRGJpRmVLanltU3pJRmhfVTB3STZwMTRPU05HQUphcnctYUJWUzcxZ3c4cXRfQzVtaW03YUo3bHZHN3R3QUk2RnAzMS1qUHdUQlpxRGdvakwzZ1RzMmN5NjRkaUtjUV81TkZia0FwSEE?oc=5",
@@ -247,6 +238,24 @@
       "image": "",
       "source": "ADEME Infos",
       "date": "2026-12-09T08:00:00+00:00",
+      "theme": "Acteurs"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbS14NWV6V2FEZW1nNGlIX3pxNlFiYmhOeDVKZnVvcTNrOVJmN25GSmxhdVFFQjRaV0xrVm5xNnV0cElGNE1XMmdybmRxcUprUnVBRURlbjBGMWdoS21fbWFiV3RuQV9fNmdUVFMwMHg2bjl4YTRIRVdRRk1CWkhKZkhSSkpzOVhxSHc?oc=5",
+      "titre": "FoodFlow : un entrepôt de 24 000 m² à Chilly-Mazarin",
+      "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbS14NWV6V2FEZW1nNGlIX3pxNlFiYmhOeDVKZnVvcTNrOVJmN25GSmxhdVFFQjRaV0xrVm5xNnV0cElGNE1XMmdybmRxcUprUnVBRURlbjBGMWdoS21fbWFiV3RuQV9fNmdUVFMwMHg2bjl4YTRIRVdRRk1CWkhKZkhSSkpzOVhxSHc?oc=5",
+      "image": "",
+      "source": "laclepublique.fr",
+      "date": "2026-12-09T08:00:00+00:00",
+      "theme": "Acteurs"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSTRhYnZPYWJySjlqc2Zac0ZkOEFWWkQ3OWtqeVZrR29wR0hJdEMwOG1HbWJzNlFONG1WME9CZDFZQXFSSGYxSnJkN0FnSV84cjJySS1vVlFtbXFCeTZtUGZJbVlnSDBEamxMNkhyWmZCdXlCLXFxVEtnM3hTOGxrWnExLTFDTE5Bb1Q1QXE4QXowN0tPOGNsY3MtbnlPZ2Rub1NVTEVSVlhvQmpxbnRIYUlpeG1OUUZJYmloWDhsTllROWhERGZWM1Bn?oc=5",
+      "titre": "Nos villes à 50 °C : quand l’immobilier apprend à faire collectif face au climat",
+      "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSTRhYnZPYWJySjlqc2Zac0ZkOEFWWkQ3OWtqeVZrR29wR0hJdEMwOG1HbWJzNlFONG1WME9CZDFZQXFSSGYxSnJkN0FnSV84cjJySS1vVlFtbXFCeTZtUGZJbVlnSDBEamxMNkhyWmZCdXlCLXFxVEtnM3hTOGxrWnExLTFDTE5Bb1Q1QXE4QXowN0tPOGNsY3MtbnlPZ2Rub1NVTEVSVlhvQmpxbnRIYUlpeG1OUUZJYmloWDhsTllROWhERGZWM1Bn?oc=5",
+      "image": "",
+      "source": "Caisse des Dépôts",
+      "date": "2026-12-08T08:00:00+00:00",
       "theme": "Acteurs"
     },
     {
@@ -284,15 +293,6 @@
       "source": "Actu-Environnement",
       "date": "2026-12-02T08:00:00+00:00",
       "theme": "Ville"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWXdiNE5CTkZzeDlmWHRuc0RhWGFieW1mcWF0NzFXNzJXWVV3WkdpQVNxSi1GN3lzbkthQkxBd2ZoOC1VcmVVR1pmWVp6M0w0eXpwOS16R3ZWc0cyYVZJelZyYi1VS3hhMG1VWVJEUjBEdnVqc0YtMmhCNzR2Y19yaDFIUkxuZXQ5N3NhSE40VDFTc3k3QmdPOVJTcHdqNGw0WS11SlVrTQ?oc=5",
-      "titre": "Le commerce de gros se mobilise pour l'emploi des personnes handicapées",
-      "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWXdiNE5CTkZzeDlmWHRuc0RhWGFieW1mcWF0NzFXNzJXWVV3WkdpQVNxSi1GN3lzbkthQkxBd2ZoOC1VcmVVR1pmWVp6M0w0eXpwOS16R3ZWc0cyYVZJelZyYi1VS3hhMG1VWVJEUjBEdnVqc0YtMmhCNzR2Y19yaDFIUkxuZXQ5N3NhSE40VDFTc3k3QmdPOVJTcHdqNGw0WS11SlVrTQ?oc=5",
-      "image": "",
-      "source": "Zepros Restauration",
-      "date": "2026-12-02T08:00:00+00:00",
-      "theme": "Acteurs"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORTY1ODFxYk8weWZSczA3Q05KS3ZTai16TGtLWnZWSVZjd0RvUU9BUjVkSVRzWVhRRks4SE1ubl9fUDZYbERrSDdkYTBMMW83WDNGNXpDWHNEeVdYWW1WOEE0WFpZVzVXLThJU1oxSkJBbG0wMWVvUlVmTnU5UGFfYUNQSVh1Q1Q2TFdVdjItU1RuOEtFbVd2QUZZbWJ1VFJyMHNEVlowVmZYd1FwdE5WVWloVzZoenhqYkFfbnQ0bk9JZWd5eF9kTmZ2WQ?oc=5",
