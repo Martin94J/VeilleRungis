@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-26T21:15:43.497812+00:00",
+  "maj": "2026-12-27T03:44:42.790168+00:00",
   "themes": [
     "Ville",
     "Acteurs",
@@ -166,7 +166,7 @@
       "image": "",
       "source": "Horizons-journal",
       "date": "2026-12-15T21:37:18+00:00",
-      "theme": "Acteurs"
+      "theme": "Divers"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQS0Iwa2ZYVmhzVHJzZ1l4NE5KQThzRXBSejcyX2tTbVFDaUVmY0twOFZCMHZTVkFOTnYyQ3VTbUdjSkhQWTMwYTdvV2pNZjg4al9CMV83OGt6ckhFZ1FjdjhJS1RUNGJob1NtOXBKMUo0T29YTVByRWZORmdpbjVudFd6TWRqMV9jVV96RkJlVnZ5ZzhoS2tOOEYwQTBXY05kczFB?oc=5",
@@ -178,13 +178,13 @@
       "theme": "Acteurs"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNkpyQlB2cWcxcnRpeHdGZ2pPOXhudm1UN3IwRENiUFRMUi1uc0Q3MjB2ejVFMFFyOTlka1h5TGV3bmoxRFdoMVh0WFlwSWpjM2hhRmptaVd0TE9wYmxMYVp5amFIVEg2dWlUMFp0RkVRWndZYWJ0WGN6cjB6LVNpVlAxWFdtQktYd1paaU5sRjVkeWdHUHNFSHg4OEh2azFZY215LVhrOUx5aXNISm55YUdGZGNzRmlfVmhod052VzdDNE9Bd1VF?oc=5",
+      "id": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTC1Samtzb0h3d3FLZFpuMjZSY1h2TFZxeVNNWU9waUlCX01DMFgwbGpETmFNSjE4a1FldnF5U1ZfVFJzSjJpbldydXZBeGtaMXZhLUtZMGVMMFpzZmVSRVFoMTQxR2pGQmVyQTE5RHRmZUNYZGRlcGd4dFdwY3pyZFFoVG1aMm5wckVQU2g5cGdVS19LekEzN1lraEZWRl9vX1dfUkRmM09acS1VZ0FFWURTQnRkZ0ROQzZKb2swOWE2N2M?oc=5",
       "titre": "Consommation. Au marché de Rungis, le commerce de gros se réinvente à l'ère du tout-livraison",
-      "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNkpyQlB2cWcxcnRpeHdGZ2pPOXhudm1UN3IwRENiUFRMUi1uc0Q3MjB2ejVFMFFyOTlka1h5TGV3bmoxRFdoMVh0WFlwSWpjM2hhRmptaVd0TE9wYmxMYVp5amFIVEg2dWlUMFp0RkVRWndZYWJ0WGN6cjB6LVNpVlAxWFdtQktYd1paaU5sRjVkeWdHUHNFSHg4OEh2azFZY215LVhrOUx5aXNISm55YUdGZGNzRmlfVmhod052VzdDNE9Bd1VF?oc=5",
+      "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTC1Samtzb0h3d3FLZFpuMjZSY1h2TFZxeVNNWU9waUlCX01DMFgwbGpETmFNSjE4a1FldnF5U1ZfVFJzSjJpbldydXZBeGtaMXZhLUtZMGVMMFpzZmVSRVFoMTQxR2pGQmVyQTE5RHRmZUNYZGRlcGd4dFdwY3pyZFFoVG1aMm5wckVQU2g5cGdVS19LekEzN1lraEZWRl9vX1dfUkRmM09acS1VZ0FFWURTQnRkZ0ROQzZKb2swOWE2N2M?oc=5",
       "image": "",
-      "source": "L'Est Républicain",
+      "source": "Le Dauphiné Libéré",
       "date": "2026-12-13T08:00:00+00:00",
-      "theme": "Acteurs"
+      "theme": "Divers"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPelBqaTB6RDFVNXJ5Z2doMFZmTzN0YTZvQWt1UXNKYjRyNlVNWDhiaTItVHNMcjh4MzgwLWlZVUM4RDd2WVU3OHhFeVBNODRQZEluWUdIS0ZzOVJGdmIwMVlyM0F0Skl2OEhhVUx5ZFc3WGpoektIbkRGUi02VTlEcmhtWkhmYkJiTEtSSlFiX0dnQnNpcjllcm1SRmFzX09yVF93bDEzT0pZTVZZbl9vdF9NUW9FUHIxSVFBMjhVMmR6WjZ5Z09WVXF5X1dkNENhVW9aeVFOcG5WVDA?oc=5",
@@ -193,7 +193,7 @@
       "image": "",
       "source": "Le Dauphiné Libéré",
       "date": "2026-12-12T08:00:00+00:00",
-      "theme": "Divers"
+      "theme": "Acteurs"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZjVQSjB3T01fdjAyV3hVYUxTN0taQXIxS2c2cXJ6RzgtR21oS1o0c05pam5XQVBiRl9aSVZMbDk2eGFiQjdSbFhmWEhYeFY2ZVZWZjZ5NmdTOXdFemlzWU51VXdmQU9mVlprM3B2SmJUSm82alViVzlsc1BZZERLUnRVMmNrc1lPel9adjk2U0w1M0U1dEV3amtpOWt2V2hwM2UyWUJEUmd4UEZ3aktn?oc=5",
@@ -223,6 +223,15 @@
       "theme": "Acteurs"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPTHFuaEhlS3pyM3g1SDZTaEVnaFZkVE1tSWFfY2hnVzFnekI4SFM4eF9SaGFNc0tPUlRmVkd5UjU5amVaQ19JZFRlZV83OXJoU3Z3cGUzU1dvS09TQlNwS3U1NGVQemlIZXg2S2xXb0NHWHFOSUNUYTdVTk5IbkdVc0RWVUxaZ0t5Rk1UaHlzVGJhdnlxM09fLW4wQUNSNTB3bDJkeTU0MTdfaHZ5dGprTzQ1UXFYbVNJWnJjYVhXRnNqVTZheVpTMkk2eE1Cc0xkdUZWSVZtRV9oenVybGhlck1oVnBVMTBRSTRRWjFDNHI4ajhIVXB2MXlsWEg3bC1CbFNNcExBUDRSMEtVYlhJYkJ1WjJCR0w3cHRBVUE1NVlkNlZQaDNrdEMyWnBtVHpCZnpHZQ?oc=5",
+      "titre": "Le grossiste alimentaire Pomona renforce son ancrage en Normandie avec le rachat d’Harcourtoise de distribution",
+      "lien": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPTHFuaEhlS3pyM3g1SDZTaEVnaFZkVE1tSWFfY2hnVzFnekI4SFM4eF9SaGFNc0tPUlRmVkd5UjU5amVaQ19JZFRlZV83OXJoU3Z3cGUzU1dvS09TQlNwS3U1NGVQemlIZXg2S2xXb0NHWHFOSUNUYTdVTk5IbkdVc0RWVUxaZ0t5Rk1UaHlzVGJhdnlxM09fLW4wQUNSNTB3bDJkeTU0MTdfaHZ5dGprTzQ1UXFYbVNJWnJjYVhXRnNqVTZheVpTMkk2eE1Cc0xkdUZWSVZtRV9oenVybGhlck1oVnBVMTBRSTRRWjFDNHI4ajhIVXB2MXlsWEg3bC1CbFNNcExBUDRSMEtVYlhJYkJ1WjJCR0w3cHRBVUE1NVlkNlZQaDNrdEMyWnBtVHpCZnpHZQ?oc=5",
+      "image": "",
+      "source": "Ouest-France",
+      "date": "2026-12-10T08:00:00+00:00",
+      "theme": "Acteurs"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPNGdzV2VYQnhLVlh0VmY4UmFrSFdXMHZreFQzSDZKMjRlOFhZU3plVGJiOXozSFIwYlJHbmU1MGl1R1JQWXN4OTROcldNb0ZvTF9CSFg3ZjQzbXk3eVFvdVdYVFpOMmVpVnBfM1IwYTViYmxKQVRyRGJpRmVLanltU3pJRmhfVTB3STZwMTRPU05HQUphcnctYUJWUzcxZ3c4cXRfQzVtaW03YUo3bHZHN3R3QUk2RnAzMS1qUHdUQlpxRGdvakwzZ1RzMmN5NjRkaUtjUV81TkZia0FwSEE?oc=5",
       "titre": "Noël se prépare au marché de Rungis : les coulisses des fêtes de fin d’année",
       "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPNGdzV2VYQnhLVlh0VmY4UmFrSFdXMHZreFQzSDZKMjRlOFhZU3plVGJiOXozSFIwYlJHbmU1MGl1R1JQWXN4OTROcldNb0ZvTF9CSFg3ZjQzbXk3eVFvdVdYVFpOMmVpVnBfM1IwYTViYmxKQVRyRGJpRmVLanltU3pJRmhfVTB3STZwMTRPU05HQUphcnctYUJWUzcxZ3c4cXRfQzVtaW03YUo3bHZHN3R3QUk2RnAzMS1qUHdUQlpxRGdvakwzZ1RzMmN5NjRkaUtjUV81TkZia0FwSEE?oc=5",
@@ -237,15 +246,6 @@
       "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcldMNjZxbXNLcmNJQkNsQnFyWUF1eE9zSTBIUFg0SnIyc1RyVjV1RGRiQU1MakNNNGFpN3JDMVpweUFIUHo4NGFmTmZzUU1abHVUWTdnM05OX3o0VXRRbFBGaXM3T0tWWmVNN1BvUFBNVWhtdDJkVXFCTWtUN1M5ZzVka3pXRUxyRFN6ejRWY2lLMTc3aFlsOFhja04zVEdsYVQ4a0VqWDJsZ3hOM2xpQ01FbDVUdWhsdHJJQg?oc=5",
       "image": "",
       "source": "ADEME Infos",
-      "date": "2026-12-09T08:00:00+00:00",
-      "theme": "Acteurs"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbS14NWV6V2FEZW1nNGlIX3pxNlFiYmhOeDVKZnVvcTNrOVJmN25GSmxhdVFFQjRaV0xrVm5xNnV0cElGNE1XMmdybmRxcUprUnVBRURlbjBGMWdoS21fbWFiV3RuQV9fNmdUVFMwMHg2bjl4YTRIRVdRRk1CWkhKZkhSSkpzOVhxSHc?oc=5",
-      "titre": "FoodFlow : un entrepôt de 24 000 m² à Chilly-Mazarin",
-      "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbS14NWV6V2FEZW1nNGlIX3pxNlFiYmhOeDVKZnVvcTNrOVJmN25GSmxhdVFFQjRaV0xrVm5xNnV0cElGNE1XMmdybmRxcUprUnVBRURlbjBGMWdoS21fbWFiV3RuQV9fNmdUVFMwMHg2bjl4YTRIRVdRRk1CWkhKZkhSSkpzOVhxSHc?oc=5",
-      "image": "",
-      "source": "laclepublique.fr",
       "date": "2026-12-09T08:00:00+00:00",
       "theme": "Acteurs"
     },
